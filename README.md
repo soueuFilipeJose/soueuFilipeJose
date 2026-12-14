@@ -1,7 +1,7 @@
 <!-- FORA DE ÉPOCA — perfil pessoal. Edite este README diretamente ou use perfil.json + scripts/montar.py. -->
 
 <p align="center">
-  <img src="./assets/chuva-ascii.gif" width="960" alt="Chuva em ASCII sobre uma rua à noite, com um letreiro iluminado e reflexos nas poças.">
+  <img src="./assets/guardiao-da-chuva.gif" width="960" alt="Chuva animada em ASCII. Um viajante ergue a lanterna diante de um guardião com galhadas, na floresta ao luar.">
 </p>
 
 <h4 align="center">
