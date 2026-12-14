@@ -1,8 +1,7 @@
 <!-- FORA DE ÉPOCA — perfil pessoal. Edite este README diretamente ou use perfil.json + scripts/montar.py. -->
 
 <p align="center">
-  <img src="./assets/titulo.svg" width="960" alt="Fora de época. Velho hardware, ideias novas."><br>
-  <img src="./assets/quarto-punk.png" width="960" alt="Quarto e oficina de um dev dos anos 90: computador CRT, fita cassete, grafite na parede e luz quente no fim da tarde.">
+  <img src="./assets/chuva-ascii.gif" width="960" alt="Chuva em ASCII sobre uma rua à noite, com um letreiro iluminado e reflexos nas poças.">
 </p>
 
 <p align="center">
