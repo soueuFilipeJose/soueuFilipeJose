@@ -1,7 +1,7 @@
 <!-- FORA DE ÉPOCA — perfil pessoal. Edite este README diretamente ou use perfil.json + scripts/montar.py. -->
 
 <p align="center">
-  <img src="./assets/lain-fusao-ascii.gif" width="960" alt="Retrato de Lain em ASCII. Cabos vindos dos monitores se fundem ao rosto, e pulsos de luz percorrem os circuitos até seu olho.">
+  <img src="./assets/lain-sala-ascii.gif" width="960" alt="Lain entre cinco monitores e cabos, desenhada inteiramente com caracteres ASCII coloridos. Os sinais percorrem os cabos e as telas brilham.">
 </p>
 
 <p align="center">
