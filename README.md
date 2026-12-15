@@ -1,7 +1,7 @@
 <!-- FORA DE ÉPOCA — perfil pessoal. Edite este README diretamente ou use perfil.json + scripts/montar.py. -->
 
 <p align="center">
-  <img src="./assets/guardiao-da-chuva.gif" width="960" alt="Chuva animada em ASCII. Um viajante ergue a lanterna diante de um guardião com galhadas, na floresta ao luar.">
+  <img src="./assets/lain-wired-ascii.gif" width="960" alt="Serial Experiments Lain em ASCII. Lain aparece entre cabos e monitores, com chuva de caracteres e um terminal conectado à Wired.">
 </p>
 
 <h4 align="center">
